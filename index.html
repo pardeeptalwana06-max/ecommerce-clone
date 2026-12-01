@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopZone - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ShopZone<span>.</span></h1>
+
+        <div class="search">
+            <input type="text" id="searchInput"
+                placeholder="Search products...">
+            <button onclick="searchProducts()">Search</button>
+        </div>
+
+        <div class="cart">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h2>Discover Your Style</h2>
+            <p>Find the best products at amazing prices.</p>
+            <button onclick="scrollToProducts()">Shop Now</button>
+        </div>
+    </section>
+
+    <main>
+        <h2 class="section-title" id="products">
+            Trending Products
+        </h2>
+
+        <div class="product-container" id="productContainer">
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 ShopZone. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
